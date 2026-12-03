@@ -1,11 +1,8 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<style>:root{color-scheme:light;box-sizing:border-box}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style>
-</head>
-<body>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Vietnam-Thailand Route</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" />
 <style>/* Leaflet 1.9.4 */
@@ -854,8 +851,8 @@ body { font-family: var(--font); background: var(--bg); color: var(--fg); displa
   <!-- Summary Dashboard -->
   <div class="summary">
     <div class="sum-card"><div class="sum-val">7</div><div class="sum-label">滞在地</div></div>
-    <div class="sum-card accent-booked"><div class="sum-val">7</div><div class="sum-label">手配済み</div></div>
-    <div class="sum-card accent-pending"><div class="sum-val">1</div><div class="sum-label">未手配</div></div>
+    <div class="sum-card accent-booked"><div class="sum-val">8</div><div class="sum-label">手配済み</div></div>
+    <div class="sum-card accent-pending"><div class="sum-val">0</div><div class="sum-label">未手配</div></div>
     <div class="sum-card"><div class="sum-val">21</div><div class="sum-label">泊</div></div>
   </div>
 
@@ -880,7 +877,7 @@ const places = [
   { id:"krabi", name:"クラビ", en:"Krabi", lat:8.0863, lng:98.9063, color:"#3b82f6", stay:"3泊4日", extra:"Venice Krabi Villa Resort（Agoda予約済）" },
   { id:"lanta", name:"ランタ島", en:"Koh Lanta", lat:7.6292, lng:99.0389, color:"#06b6d4", stay:"3泊4日", extra:"Cliff Lanta Suite（Agoda予約済）" },
   { id:"yaonoi", name:"ヤオノイ島", en:"Koh Yao Noi", lat:8.1307, lng:98.5810, color:"#14b8a6", stay:"3泊4日", extra:"マリンハウス（Airbnb予約済）" },
-  { id:"phuket", name:"プーケット", en:"Phuket", lat:7.8804, lng:98.3923, color:"#d946ef", stay:"4泊5日（2宿）", extra:"Thavorn Beach Village（Expedia予約済）+ 後半未定" }
+  { id:"phuket", name:"プーケット", en:"Phuket", lat:7.8804, lng:98.3923, color:"#d946ef", stay:"4泊5日（2宿）", extra:"Thavorn Beach Village + Kalima Resort（予約済）" }
 ];
 
 const segments = [
@@ -924,7 +921,7 @@ const timeline = [
   { type:"stay", c:"#d946ef", mapId:"phuket", title:"プーケット（前半）", dates:"1/19（火）— 1/21（木）", tag:"2泊3日",
     hotel:{ booked:true, name:"Thavorn Beach Village Resort & Spa", addr:"6/2 Moo 6, Nakalay Bay, Kamala, Phuket 83150", io:"1/19 IN → 1/21 OUT", url:"https://www.thavornbeachvillage.com/", mapUrl:"https://maps.app.goo.gl/7zFHfY8jhPMcPHFt5", note:"Expedia予約済｜5つ星リゾート｜プライベートビーチ" }},
   { type:"stay", c:"#d946ef", mapId:"phuket", title:"プーケット（後半）", dates:"1/21（木）— 1/23（土）", tag:"2泊3日",
-    hotel:{ booked:false, name:"未定", addr:"-", io:"1/21 IN → 1/23 OUT", note:"パトンビーチ or オールドタウン推奨" }},
+    hotel:{ booked:true, name:"Kalima Resort & Spa, Phuket", addr:"338/1 Prabaramee Rd., Patong Beach, Patong, Phuket 83150", io:"1/21 IN → 1/23 OUT", url:"https://www.booking.com/hotel/th/kalima-resort-and-spa.ja.html", mapUrl:"https://maps.app.goo.gl/x8GM9Pj1DC8iEwTs7", note:"Booking.com予約済｜5つ星リゾート｜パトンビーチ｜スパ・プール付" }},
   { type:"move", mc:"#e879a0", badge:"✈ 帰国便", title:"プーケット → ホーチミン → 羽田", dates:"1/23（土）— 1/24（日）", desc:"HKT → SGN経由 → HND", sub:"1/24 日本帰国", mapId:"haneda",
     flights:[
       { flightNo:"VN620", airline:"ベトナム航空", dep:"18:50", depAirport:"プーケット空港（HKT）", arr:"20:55", arrAirport:"タンソンニャット空港（SGN）", duration:"約2h05m", date:"1/23" },
@@ -1086,5 +1083,4 @@ timeline.forEach(item => {
   tlEl.appendChild(el);
 });
 </script>
-</body>
 </html>
